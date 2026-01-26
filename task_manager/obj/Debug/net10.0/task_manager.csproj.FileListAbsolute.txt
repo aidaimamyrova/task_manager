@@ -1,0 +1,14 @@
+/Users/aidai/RiderProjects/task_manager/task_manager/bin/Debug/net10.0/task_manager
+/Users/aidai/RiderProjects/task_manager/task_manager/bin/Debug/net10.0/task_manager.deps.json
+/Users/aidai/RiderProjects/task_manager/task_manager/bin/Debug/net10.0/task_manager.runtimeconfig.json
+/Users/aidai/RiderProjects/task_manager/task_manager/bin/Debug/net10.0/task_manager.dll
+/Users/aidai/RiderProjects/task_manager/task_manager/bin/Debug/net10.0/task_manager.pdb
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.AssemblyInfoInputs.cache
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.AssemblyInfo.cs
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.csproj.CoreCompileInputs.cache
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.dll
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/refint/task_manager.dll
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.pdb
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.genruntimeconfig.cache
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/ref/task_manager.dll
