@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("task_manager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdf27289d3fe754cab2b310402a9922dc0cecbd0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf9f299a9f79b856fd0afa7f205e09afff1e7f0e")]
 [assembly: System.Reflection.AssemblyProductAttribute("task_manager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("task_manager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -6,7 +6,9 @@ namespace task_manager
     {
         static void Main(string[] args)
         {
-            
+            Services service = new Services();
+            Ui menu = new Ui(service);
+            menu.Start();
         }
     }
 }

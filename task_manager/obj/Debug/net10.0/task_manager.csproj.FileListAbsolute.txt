@@ -12,3 +12,4 @@
 /Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.pdb
 /Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.genruntimeconfig.cache
 /Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/ref/task_manager.dll
+/Users/aidai/RiderProjects/task_manager/task_manager/obj/Debug/net10.0/task_manager.sourcelink.json
