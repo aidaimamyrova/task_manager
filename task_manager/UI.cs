@@ -9,7 +9,6 @@ public class Ui
     public Ui(Services service)
     {
         this.service = service;
-        
     }
 
     public void Start()
@@ -102,7 +101,7 @@ public class Ui
             }
             else
             {
-                Console.WriteLine("Invalid input");
+                Console.WriteLine("Task was successfully completed");
             }
         }
     }

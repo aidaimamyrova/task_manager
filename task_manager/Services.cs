@@ -67,7 +67,10 @@ public class Services
     public bool CompleteTask(int id)
     {
         var task = tasks.FirstOrDefault(t => t.Id == id);
-        if (task == null) return false;
+        if (task == null)
+        {
+            return false;
+        }
         
         task.Completed = true;
         Save();
